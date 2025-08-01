@@ -1,0 +1,26 @@
+{
+  "Category1": {
+    "Sub Category 1": "Dear Customer,\n\nPlease find your invoice attached.\n\nBest regards,\nSahil Sahu",
+    "Sub Category 2": "Dear Customer,\n\nYour refund has been processed and should reach you within 3-5 business days.\n\nThank you,\nSahil Sahu"
+  },
+  "Category2": {
+    "Sub Category 1": "Hello,\n\nThank you for reporting the issue. Our technical team is investigating and will resolve it shortly.\n\nRegards,\nSahil Sahu",
+    "Sub Category 2": "Hi,\n\nWe appreciate your inquiry and will get back to you within 24 hours.\n\nBest,\nSahil Sahu"
+  },
+  "Category3": {
+    "Sub Category 1": "Dear Customer,\n\nPlease find your invoice attached.\n\nBest regards,\nSahil Sahu",
+    "Sub Category 2": "Dear Customer,\n\nYour refund has been processed and should reach you within 3-5 business days.\n\nThank you,\nSahil Sahu"
+  },
+  "Category4": {
+    "Sub Category 1": "Hello,\n\nThank you for reporting the issue. Our technical team is investigating and will resolve it shortly.\n\nRegards,\nSahil Sahu",
+    "Sub Category 2": "Hi,\n\nWe appreciate your inquiry and will get back to you within 24 hours.\n\nBest,\nSahil Sahu"
+  },
+  "Category5": {
+    "Sub Category 1": "Dear Customer,\n\nPlease find your invoice attached.\n\nBest regards,\nSahil Sahu",
+    "Sub Category 2": "Dear Customer,\n\nYour refund has been processed and should reach you within 3-5 business days.\n\nThank you,\nSahil Sahu"
+  },
+  "Category6": {
+    "Sub Category 1": "Hello,\n\nThank you for reporting the issue. Our technical team is investigating and will resolve it shortly.\n\nRegards,\nSahil Sahu",
+    "Sub Category 2": "Hi,\n\nWe appreciate your inquiry and will get back to you within 24 hours.\n\nBest,\nSahil Sahu"
+  }
+}
