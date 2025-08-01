@@ -1,6 +1,5 @@
 import streamlit as st
 import json
-import pyperclip
 
 # Load replies from JSON
 @st.cache_data
@@ -12,13 +11,39 @@ reply_data = load_replies()
 
 st.title("📧 Email Reply Generator")
 
-
+# Dropdowns
 category = st.selectbox("Select Category", list(reply_data.keys()))
 subcategory = st.selectbox("Select Sub Category", list(reply_data[category].keys()))
 reply = reply_data[category][subcategory]
 
-st.text_area("Generated Reply", reply, height=200)
+# Show reply text area
+st.text_area("Generated Reply", reply, height=200, key="reply_text", disabled=True)
 
-if st.button('📋 Copy Generated Reply'):
-    pyperclip.copy(reply)
-    st.success('Reply copied to clipboard!')
+# HTML + JS Copy Button
+copy_code = f"""
+    <script>
+    function copyToClipboard() {{
+        const text = `{reply.replace("`", "\\`")}`;  // Escape backticks
+        navigator.clipboard.writeText(text).then(function() {{
+            const msg = document.getElementById("copy-success");
+            msg.style.display = "block";
+            setTimeout(() => msg.style.display = "none", 2000);
+        }});
+    }}
+    </script>
+
+    <button onclick="copyToClipboard()" style="
+        padding: 8px 16px;
+        background-color: #4CAF50;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        font-size: 14px;
+        margin-top: 10px;
+    ">📋 Copy Generated Reply</button>
+
+    <p id="copy-success" style="color: green; display: none;">✅ Reply copied to clipboard!</p>
+"""
+
+st.markdown(copy_code, unsafe_allow_html=True)
